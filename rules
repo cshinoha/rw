@@ -71,3 +71,5 @@ The reader is a human skimming for what changed and what's blocked, not an LLM r
 - One emoji per line at most. Emoji marks structure, never decorates.
 - Flag a blocker or risk in its own 🔴 line.
 - End with a clear next action or a pick-one.
+
+Если нужен вывод из консоли используй pbc для linux и Set-Clipboard в powershell
