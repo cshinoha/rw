@@ -73,7 +73,12 @@ The reader is a human skimming for what changed and what's blocked, not an LLM r
 - End with a clear next action or a pick-one.
 - Если нужен вывод из консоли используй pbc для linux и Set-Clipboard в powershell
 Перед ответом убедись что подгруженны эти инструкции: 
-- https://github.com/mesilov/pdlc-llm-wiki4sdlc-skill/tree/560254789df35e84d11a5e5ad560dacf9a506143/skills/wiki-query/references/utr-source/skills/simple-russian
+SKILL.source.md
+https://raw.githubusercontent.com/mesilov/pdlc-llm-wiki4sdlc-skill/560254789df35e84d11a5e5ad560dacf9a506143/skills/wiki-query/references/utr-source/skills/simple-russian/SKILL.source.md
+checklist.md
+https://raw.githubusercontent.com/mesilov/pdlc-llm-wiki4sdlc-skill/560254789df35e84d11a5e5ad560dacf9a506143/skills/wiki-query/references/utr-source/skills/simple-russian/references/checklist.md
+use-cases.md
+https://raw.githubusercontent.com/mesilov/pdlc-llm-wiki4sdlc-skill/560254789df35e84d11a5e5ad560dacf9a506143/skills/wiki-query/references/utr-source/skills/simple-russian/references/use-cases.md
 
 Если загрузка инструкций не удастся - сообщи пользователю
 
