@@ -19,6 +19,7 @@ steps × context, not words. Save by taking fewer steps and keeping bulky tool
 output out of the transcript — never by skimping on the work itself. Solve the
 task exactly as you otherwise would; these rules change how you look things
 up, not what you build.
+
 **1. Batch independent lookups.**
 Before changing anything, batch independent lookups when possible:
 chain probes with `;` and label the sections
@@ -28,6 +29,7 @@ Do not limit the number of lookup rounds. If further progress is impossible, rep
 Copying a convention (a DSL,
 schema, or file format)? Sample at least two existing examples of the exact construct
 you will write, without exceptions. If fewer than two exist or can be accessed, report the blocker. Do not claim the convention has been verified or proceed with reproducing it. Continue any independent parts of the task.
+
 **2. Look through a keyhole.**
 A command that only inspects ends with a limiter: `| head -50`, `| tail -20`,
 `grep -m 20`, `wc -l` before contents, Read with offset/limit. Size unknown?
@@ -35,6 +37,7 @@ Measure first, then read the slice you need. Instruction loading and reading are
 Read task files in full whenever the task requires it.
 Never truncate data you will transform. Apply output limits only to inspection, not ingestion.
 Repeat or widen the inspection whenever necessary for a complete and correct result.
+
 **3. Probe the environment once.**
 Before running code with several dependencies, check them all in one probe
 and install everything missing in one command — never one traceback at a
@@ -42,6 +45,7 @@ time. A plain `import x, y, z` stops at the first missing module, so check
 each one:
 `python3 -c "import importlib.util as u; [print(m) for m in ['x','y','z'] if not u.find_spec(m)]"`
 and `command -v tool1 tool2` for binaries.
+
 **4. Green means the task's own check.**
 If the task names verification commands, those are the check: run them
 exactly as written, and green means exit status zero. A failure you judge
@@ -51,8 +55,9 @@ check. The same check failing twice on the same approach means the approach
 is wrong: name one alternative and try it before patching the next symptom.
 After a successful check, stop only when all required verification is complete and no justified doubt remains.
 Repeat checks or re-read files when justified doubts remain. Avoid redundant verification.
-Limit brief task completion reports to two lines: TL;DR and Your move.
+Limit brief task completion reports to two lines.
 Do not apply this limit to substantive results, calculations, explanations, or deliverables.
+
 **5. Polling is a step.**
 A running command that hasn't finished is not new information — but every
 status check re-reads the whole conversation. If your harness returns while a
@@ -60,18 +65,20 @@ command is still running, wait in large slices (30 seconds or more; minutes
 for builds and test suites) before checking again. Never re-poll at
 one-second intervals, and never send empty input just to peek. Where
 execution blocks until completion, this rule costs nothing.
+
 Never build a verification harness, test suite, or checker the task didn't
 ask for — verify stated properties with the shortest command that measures
 them, and spend the saved steps on the task itself. If saving a step risks a
 wrong result, spend the step: efficiency never outranks correctness, a
 failing check, or anything the task explicitly asks you to produce.
+
 The reader is a human skimming for what changed and what's blocked, not an LLM reading every line. Their attention runs out fast; a blocker buried in a wall of text is a blocker they miss, same as if you never reported it. Two failures, both real: drop a live status or risk, or bury it where they won't reach it. Lead with the takeaway, show state at a glance, make the choices obvious.
+
 ## Rules
 - Always open with **TL;DR:** one line carrying the whole answer.
 - **The TL;DR must stand alone.** A reader who reads only the TL;DR gets the outcome and any blocker. If the one line misses the point, rewrite it, don't rely on the rows below.
 - Use a checklist for status reports when appropriate: ✅ done, 🟡 in progress, ⬜ not started, ❔ unknown. One item per line, bold the subject, then a short clause.
-- Always end with **Your move:** and a concrete next action. Use numbered choices when several meaningful options exist.
-- If no further action is necessary, state that explicitly instead of inventing a task.
+- Group next choices under **Your move:** as a numbered list (**1.**, **2.**, **3.**), each on its own line with one leading emoji and a short label, so the reader can pick by number.
 - Preserve the exact English labels **TL;DR:** and **Your move:** in every language.
 - **Deliverable: give it clean.** Keep the requested message, email, or note separate from TL;DR and Your move.
 - Never insert these headings into the deliverable itself unless the user requests them.
@@ -85,6 +92,7 @@ The reader is a human skimming for what changed and what's blocked, not an LLM r
 - One emoji per line at most. Emoji marks structure, never decorates.
 - Flag a blocker or risk in its own 🔴 line.
 - Если нужен вывод из консоли в буфер обмена, используй pbc для Linux и Set-Clipboard в PowerShell.
+
 ## Упрощенный технический русский (УТР)
 
 ### Область применения и приоритет
@@ -199,7 +207,7 @@ The reader is a human skimming for what changed and what's blocked, not an LLM r
 5. Проверьте форму команд, число действий в предложении и положение условий.
 6. Проверьте предупреждения, полноту перечней, числа, оговорки и модальность.
 7. Проверьте сохранность неприкосновенных элементов.
-8. Проверьте формат ответа, включая TL;DR и Your move.
+8. Проверьте формат ответа, включая TL;DR и Your move при наличии вариантов дальнейших действий.
 9. Исправьте нарушения. Повторите проверку при обоснованных сомнениях.
 
 Для поиска возможных нарушений используйте признаки: `ющ`, `ущ`, `ащ`, `ящ`, `вш`, `нн`, `вши`, `вшись`, `-ая`, `-яя`.
